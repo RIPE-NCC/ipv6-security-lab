@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20261207.0](https://www.github.com/RIPE-NCC/ipv6-security-lab/compare/v0.20240816.0...v0.20261207.0) (2026-12-07)
+
+
+### Bug Fixes
+
+* add workaround for Vagrant on newest macOS ([423132c](https://www.github.com/RIPE-NCC/ipv6-security-lab/commit/423132c4ef34cd916cf6d5c6f8181a1d281431e7))
+
 ## [0.20240816.0](https://www.github.com/RIPE-NCC/ipv6-security-lab/compare/v0.20230403.0...v0.20240816.0) (2024-08-16)
 
 
